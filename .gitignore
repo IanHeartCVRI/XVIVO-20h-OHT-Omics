@@ -1,0 +1,13 @@
+# Keep analysis inputs, results and local credentials out of Git.
+*
+!*/
+!*.py
+!*.R
+!*.ipynb
+!*.md
+!.gitignore
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+data/
+results/
