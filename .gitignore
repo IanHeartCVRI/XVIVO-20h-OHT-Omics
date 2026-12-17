@@ -11,3 +11,7 @@
 __pycache__/
 data/
 results/
+
+# Reviewed porcine RNA-seq data
+!/transcriptomics/counts/HOPE20h_raw_counts.csv
+!/transcriptomics/counts/samples.csv

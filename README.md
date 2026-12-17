@@ -2,6 +2,8 @@
 
 Analysis code for porcine cardiac preservation. The primary comparison is 20-hour hypothermic oxygenated perfusion (HOPE20h) versus pooled 4-hour controls (SCS4h and HOPE4h). Individual scripts also cover pairwise comparisons.
 
+[HOPE20h raw RNA-seq counts and audit](transcriptomics/counts) cover all four extended-preservation pigs. The comparison notebook also needs the four controls from the original workbook.
+
 ## Where to start
 
 | Analysis | Entry point | Inputs and purpose |
@@ -24,4 +26,4 @@ Some Python files use Colab upload widgets and `!pip` or `%pip` commands. Paste 
 - Notebook cell sources are preserved. Saved outputs, execution counts and interactive metadata have been cleared.
 - The three [discordance versions](integrated/discordance) are separate. The original unnumbered script is in v1. Other revised and fixed variants retain their filenames.
 - Six rich-text scripts were converted to Python. They cover AGE–RAGE tables and GSEA, cardiac markers, WGCNA module 2, leading-edge redundancy and [PDF conversion](figures). The leading-edge redundancy file needed an opening triple quote to match the closing delimiter in its introduction.
-- Data, generated figures, reports and result archives are excluded. The analyses have not been rerun or independently validated.
+- Only the audited HOPE20h count matrix and sample manifest are included as study data. Generated figures, reports and result archives are excluded. The analyses have not been rerun or independently validated.
